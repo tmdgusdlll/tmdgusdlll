@@ -34,7 +34,7 @@ Java · Kotlin · Spring Boot · JPA · Kafka · Redis · MySQL · PostgreSQL ·
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=tmdgusdlll&utm_content=farm">
 <img
   src="https://render.gitanimals.org/farms/tmdgusdlll"
-  width="600"
+  width="400"
   height="300"
 />
 </a>
