@@ -30,3 +30,11 @@ Java · Kotlin · Spring Boot · JPA · Kafka · Redis · MySQL · PostgreSQL ·
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:leesh27955@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EC%8A%B9%ED%98%84-%EC%9D%B4-6a01963a5/)
 
 📧 leesh27955@gmail.com
+
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=tmdgusdlll&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/tmdgusdlll"
+  width="600"
+  height="300"
+/>
+</a>
